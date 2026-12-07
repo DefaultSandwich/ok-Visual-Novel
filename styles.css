@@ -1,11 +1,13 @@
 body{
-    max-height: 1vh;
+    width: 1vw;
+    aspect-ratio: 16 / 9;
+
 }
 div.dialogue{
     outline: 0.5em;
     outline-color: black;
     border-radius: 1em;
     position: static;
-    width: 1vw;
+    width: 100vw;
     height: 10em;
 }
