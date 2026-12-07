@@ -5,7 +5,7 @@ body{
 
 }
 div.dialogue{
-    outline: solid;
+    outline-style: solid;
     outline: 0.5em;
     outline-color: black;
     border-radius: 1em;
