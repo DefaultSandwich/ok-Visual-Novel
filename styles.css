@@ -5,6 +5,7 @@ body{
 }
 div.viewport{
     background-image: url("https://commons.wikimedia.org/wiki/File:A_public_school_classroom_at_Springfield_Township_High_School_in_Pennsylvania,_United_States_01.jpg");
+    background-color: magenta;
     width: 100vw;
     height: auto;
     aspect-ratio: 16 / 9;
