@@ -1,16 +1,17 @@
-body{
+body {
     margin: 0;
-    height: 100vh ;
-    width: 100vw;
-}
-div.window{
-    margin: 0;
-    background :black;
-    height: 100vh ;
+    height: 100vh;
     width: 100vw;
 }
 
-div.viewport{
+div.window {
+    margin: 0;
+    background: black;
+    height: 100vh;
+    width: 100vw;
+}
+
+div.viewport {
     align-self: center;
     background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/A_public_school_classroom_at_Springfield_Township_High_School_in_Pennsylvania%2C_United_States_01.jpg/1920px-A_public_school_classroom_at_Springfield_Township_High_School_in_Pennsylvania%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250426065424");
     background-size: cover;
@@ -21,19 +22,22 @@ div.viewport{
     aspect-ratio: 16 / 9;
 
 }
-div.ui{
+
+div.ui {
+    position: absolute;
     height: 11em;
     width: 90vw;
     margin: 0;
 }
-div.dialogue{
+
+div.dialogue {
     align-self: baseline;
     background-color: white;
     outline-style: solid;
     outline-width: 0.1em;
     outline-color: black;
     border-radius: 1em;
-    position: absolute;
+
     width: 90vw;
     height: 10em;
 }
