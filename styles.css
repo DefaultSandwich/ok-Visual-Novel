@@ -5,6 +5,7 @@ body {
 }
 
 div.window {
+    display: flex;
     margin: 0;
     background: black;
     height: 100vh;
@@ -12,6 +13,7 @@ div.window {
 }
 
 div.viewport {
+    align-self: center;
     justify-content: center;
     display: flex;
     background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/A_public_school_classroom_at_Springfield_Township_High_School_in_Pennsylvania%2C_United_States_01.jpg/1920px-A_public_school_classroom_at_Springfield_Township_High_School_in_Pennsylvania%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250426065424");
