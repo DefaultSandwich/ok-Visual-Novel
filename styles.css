@@ -1,4 +1,7 @@
 body{
+    fill :white
+}
+div.viewport{
     width: 100vw;
     height: auto;
     aspect-ratio: 16 / 9;
