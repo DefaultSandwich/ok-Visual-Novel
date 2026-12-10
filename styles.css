@@ -19,7 +19,7 @@ div.dialogue{
     align-self: baseline;
     background-color: white;
     outline-style: solid;
-    outline-width: 0.5em;
+    outline-width: 0.1em;
     outline-color: black;
     border-radius: 1em;
     position: absolute;
