@@ -32,10 +32,11 @@ div.ui {
     align-self: flex-end;
     display: block;
     position: absolute;
-    height: 11em;
-    width: 90vw;
+    height: 25%;
+    width: 90%;
     margin: 0;
-    bottom: 4em;
+    bottom: 10%;
+  
 }
 
 div.dialogue {
@@ -50,7 +51,7 @@ div.dialogue {
     padding: 1em;
     width: 90vw;
     height: 10em;
-    max-height: 50vh;
+    
 }
 div.stage{
     position: absolute;
