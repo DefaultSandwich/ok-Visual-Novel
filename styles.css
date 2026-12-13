@@ -34,6 +34,7 @@ div.ui {
     height: 11em;
     width: 90vw;
     margin: 0;
+    bottom: 4em;
 }
 
 div.dialogue {
@@ -49,9 +50,9 @@ div.dialogue {
     width: 90vw;
     height: 10em;
 }
-div.npc{
-    background-image: url("./storyAssets/sprites/kota.png");
-    background-size: cover;
-    background-position: center;
-    background-color: magenta;
+div.stage{
+    position: absolute;
+}
+img.npc{
+   position: absolute;
 }
