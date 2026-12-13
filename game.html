@@ -5,7 +5,17 @@
     <meta charset="UTF-8">
     <title>Ok Visual Novel</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="slide.js"></script>
     <meta meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+
+    <script>
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'space') {
+                toggleUI()
+            }
+        });
+    </script>
 </head>
 
 <body>
@@ -15,7 +25,7 @@
                 <img class="npc" id="kota" src="./storyAssets/sprites/kota.png">
             </div>
 
-            <div class="ui">
+            <div id="ui" class="ui">
                 <div class="dialogue">
                     Hello, my name is Kota.
 
@@ -27,7 +37,7 @@
                     <button>save</button>
                     <button onclick="document.location='./index.html'">exit</button>
                 </div>
-                    
+
             </div>
         </div>
     </div>
