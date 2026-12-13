@@ -13,6 +13,7 @@ div.window {
 }
 
 div.viewport {
+    position: absolute;
     align-self: center;
     justify-content: center;
     display: flex;
@@ -49,6 +50,7 @@ div.dialogue {
     padding: 1em;
     width: 90vw;
     height: 10em;
+    max-height: 50vh;
 }
 div.stage{
     position: absolute;
