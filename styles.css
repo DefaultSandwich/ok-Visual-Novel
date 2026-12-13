@@ -67,3 +67,7 @@ img.npc{
    object-fit: cover;
 
 }
+
+[hidden] {
+    display: none !important;
+}
