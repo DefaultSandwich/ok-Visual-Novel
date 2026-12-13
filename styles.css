@@ -49,3 +49,9 @@ div.dialogue {
     width: 90vw;
     height: 10em;
 }
+div.npc{
+    background-image: url("./storyAssets/sprites/kota.png");
+    background-size: cover;
+    background-position: center;
+    background-color: magenta;
+}
