@@ -29,7 +29,7 @@ div.viewport {
 }
 
 div.ui {
-
+    font-family: "inter";
     align-self: flex-end;
     display: flex;
     flex-direction: column;
