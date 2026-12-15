@@ -18,7 +18,7 @@ async function getScript() {
 
 let script = []
 
-function setUpScript() {
+function setupScript() {
     script = scriptCache.split(/\r?\n/)
     console.log(script)
 
