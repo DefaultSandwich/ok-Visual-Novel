@@ -1,31 +1,31 @@
 
-
+const scriptCache
 
 async function getScript() {
-  const url = "./storyAssets/GameScript.md";
-  try {
-    const response = await fetch(url);
-    if (!response.ok) {
-      throw new Error(`Response status: ${response.status}`);
-    }
+    const url = "./storyAssets/GameScript.md";
+    try {
+        const response = await fetch(url);
+        if (!response.ok) {
+            throw new Error(`Response status: ${response.status}`);
+        }
 
-    const scriptCache  = await response.text();
-    console.log(scriptCache);
-  } catch (error) {
-    console.error(error.message);
-  }
+        scriptCache = await response.text();
+        console.log(scriptCache);
+    } catch (error) {
+        console.error(error.message);
+    }
 }
 
 let script = []
 
-function setUpScript(){
+function setUpScript() {
     script = scriptCache.split(/\r?\n/)
     console.log(script)
 
 
 }
 
-function loadDialogue(){
+function loadDialogue() {
     document.getElementById().innerHTML = script[0]
 
 }
@@ -35,7 +35,7 @@ function loadDialogue(){
 
 let UIvisible = true
 
-function toggleUI(){
+function toggleUI() {
     UIvisible = !UIvisible
 
     document.getElementById("ui").hidden = !UIvisible
