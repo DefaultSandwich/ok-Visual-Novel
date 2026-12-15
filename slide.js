@@ -1,5 +1,5 @@
 
-const scriptCache
+let scriptCache
 
 async function getScript() {
     const url = "./storyAssets/GameScript.md";
@@ -9,7 +9,7 @@ async function getScript() {
             throw new Error(`Response status: ${response.status}`);
         }
 
-        scriptCache = await response.text();
+        scriptCache =  await response.text();
         console.log(scriptCache);
     } catch (error) {
         console.error(error.message);
