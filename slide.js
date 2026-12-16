@@ -32,7 +32,9 @@ function loadDialogue() {
 }
 
 function nextLine(){
+    //Increase line by one
     line++
+    //update dialogue html
     loadDialogue()
 }
 
