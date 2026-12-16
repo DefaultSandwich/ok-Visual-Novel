@@ -1,5 +1,6 @@
 
 let scriptCache
+let line = 0
 
 async function getScript() {
     const url = "./storyAssets/GameScript.md";
@@ -26,10 +27,14 @@ function setupScript() {
 }
 
 function loadDialogue() {
-    document.getElementById().innerHTML = script[0]
+    document.getElementById("").innerHTML = script[line - 1]
 
 }
 
+function nextLine(){
+    line++
+    loadDialogue()
+}
 
 
 
