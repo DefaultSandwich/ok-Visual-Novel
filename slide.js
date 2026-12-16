@@ -27,7 +27,7 @@ function setupScript() {
 }
 
 function loadDialogue() {
-    document.getElementById("").innerHTML = script[line - 1]
+    document.getElementById("dialogue").innerHTML = script[line - 1]
 
 }
 
