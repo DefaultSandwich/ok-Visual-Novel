@@ -1,2 +1,4 @@
-"My name is Kota"
-"Nice to meet you"
+"1 -- My name is Kota"
+"2 -- Nice to meet you"
+"3 -- What's your name?"
+"4 -- Nice to meet you"
