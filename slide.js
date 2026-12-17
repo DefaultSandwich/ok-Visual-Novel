@@ -51,10 +51,10 @@ function parseScript() {
 function loadDialogue() {
     switch (script[line - 1].type) {
         case "dialogue":
-            document.getElementById("dialogue").innerHTML = script[line - 1];
+            document.getElementById("dialogue").innerHTML = script[line - 1].content;
 
         case "command":
-            runCommand((script[line - 1].line));
+            runCommand((script[line - 1].content));
 
 
     }
