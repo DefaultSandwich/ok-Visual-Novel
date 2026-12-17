@@ -1,6 +1,6 @@
 
 let scriptCache
-let line = 1
+let lineID = 1
 
 async function fetchScript() {
     const url = "./storyAssets/GameScript.md";
@@ -60,9 +60,9 @@ function parseCommand(command) {
 }
 
 function loadDialogue() {
-    switch (script[line - 1].type) {
+    switch (script[lineID - 1].type) {
         case "dialogue":
-            document.getElementById("dialogue").innerHTML = script[line - 1].content;
+            document.getElementById("dialogue").innerHTML = script[lineID - 1].content;
 
         case "command":
             runCommand((script[line - 1].content));
