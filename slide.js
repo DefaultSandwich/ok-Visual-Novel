@@ -13,7 +13,7 @@ async function fetchScript() {
         scriptCache =  await response.text();
         console.log(scriptCache);
 
-        await setupScript();
+        await parseScript();
         await loadDialogue();
 
     } catch (error) {
@@ -23,7 +23,8 @@ async function fetchScript() {
 
 let script = []
 
-function setupScript() {
+function parseScript() {
+
     script = scriptCache.split(/\r?\n/)
     console.log(script)
 
