@@ -38,9 +38,8 @@ function parseScript() {
                 };
             }
 
-
             return
-            parseCommand();
+            parseCommand(line);
 
 
 
@@ -50,7 +49,11 @@ function parseScript() {
 
 }
 
-function parseCommand(command) {
+function parseCommand(line) {
+    let command = line
+
+
+
     return {
         type: "command",
         command: line[0],
