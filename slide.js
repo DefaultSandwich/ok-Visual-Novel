@@ -39,9 +39,11 @@ function parseScript() {
             }
 
 
-            return {
-                parseCommand();
-            }
+            return
+            parseCommand();
+
+
+
         });
     console.log(script)
 
@@ -49,15 +51,14 @@ function parseScript() {
 }
 
 function parseCommand(command) {
-
-
-
     return {
         type: "command",
         command: line[0],
         content: line[1]
     };
 }
+
+
 
 function loadDialogue() {
     switch (script[lineID - 1].type) {
