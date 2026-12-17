@@ -12,6 +12,10 @@ async function getScript() {
 
         scriptCache =  await response.text();
         console.log(scriptCache);
+
+        await setupScript();
+        await loadDialogue();
+
     } catch (error) {
         console.error(error.message);
     }
