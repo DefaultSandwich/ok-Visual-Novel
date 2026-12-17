@@ -1,3 +1,4 @@
+label start:
 "1 -- My name is Kota"
 "2 -- Nice to meet you"
 show happy face

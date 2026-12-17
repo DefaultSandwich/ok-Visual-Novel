@@ -38,14 +38,25 @@ function parseScript() {
                 };
             }
 
+
             return {
-                type: "command",
-                content: line
-            };
+                parseCommand();
+            }
         });
     console.log(script)
 
 
+}
+
+function parseCommand(command) {
+
+
+
+    return {
+        type: "command",
+        command: line[0],
+        content: line[1]
+    };
 }
 
 function loadDialogue() {
@@ -78,6 +89,6 @@ function toggleUI() {
     document.getElementById("ui").hidden = !UIvisible
 }
 
-function runCommand(command){
+function runCommand(command) {
     console.log(command)
 }
