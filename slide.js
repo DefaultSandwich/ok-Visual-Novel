@@ -2,7 +2,7 @@
 let scriptCache
 let line = 1
 
-async function getScript() {
+async function fetchScript() {
     const url = "./storyAssets/GameScript.md";
     try {
         const response = await fetch(url);
