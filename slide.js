@@ -1,6 +1,6 @@
 
 let scriptCache
-let line = 0
+let line = 1
 
 async function getScript() {
     const url = "./storyAssets/GameScript.md";
