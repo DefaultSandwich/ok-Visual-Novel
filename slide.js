@@ -25,7 +25,7 @@ let script = []
 
 function parseScript() {
 
-    script = scriptCache.script
+    script = scriptCache
         .trim()
         .split("\n")
         .map(line => {
