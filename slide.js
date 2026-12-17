@@ -10,7 +10,7 @@ async function fetchScript() {
             throw new Error(`Response status: ${response.status}`);
         }
 
-        scriptCache =  await response.text();
+        scriptCache = await response.text();
         console.log(scriptCache);
 
         await parseScript();
@@ -25,18 +25,43 @@ let script = []
 
 function parseScript() {
 
-    script = scriptCache.split(/\r?\n/)
+    script = scriptCache.script
+        .trim()
+        .split("\n")
+        .map(line => {
+            line = line.trim();
+
+            if (line.startsWith('"') && line.endsWith('"')) {
+                return {
+                    type: "dialogue",
+                    content: line.slice(1, -1)
+                };
+            }
+
+            return {
+                type: "command",
+                content: line
+            };
+        });
     console.log(script)
 
 
 }
 
 function loadDialogue() {
-    document.getElementById("dialogue").innerHTML = script[line - 1]
+    switch (script[line - 1].type) {
+        case "dialogue":
+            document.getElementById("dialogue").innerHTML = script[line - 1];
+
+        case "command":
+            runCommand((script[line - 1].line));
+
+
+    }
 
 }
 
-function nextLine(){
+function nextLine() {
     //Increase line by one
     line++
     //update dialogue html
@@ -51,4 +76,8 @@ function toggleUI() {
     UIvisible = !UIvisible
 
     document.getElementById("ui").hidden = !UIvisible
+}
+
+function runCommand(command){
+    console.log(command)
 }
