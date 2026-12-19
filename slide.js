@@ -85,6 +85,9 @@ function nextLine() {
 }
 
 function loadCommand(depth) {
+
+
+
     //check excessive recursion
     if (depth > 5) {
         console.warn("excessive recursion detected")
@@ -101,10 +104,16 @@ function loadCommand(depth) {
             ;
         case "show":
             showObject()
+            lineID++
+            loadCommand(depth++)
+
             break
             ;
         case "hide":
             hideObject()
+            lineID++
+            loadCommand(depth++)
+            
             break
             ;
         case "jump":
