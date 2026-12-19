@@ -47,11 +47,17 @@ div.menu {
     height: 30%;
     width: 90%;
     margin: 0;
-    bottom: 5%;
+    bottom: 40%;
+
+    justify-content: space-between;
 }
 
-div.option {
-    width: 90%;
+button.option {
+    
+    width: 50%;
+    height: 20%;
+    box-sizing: border-box;
+    align-self: center;
 }
 
 div.console {
