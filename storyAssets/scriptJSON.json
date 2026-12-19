@@ -2,11 +2,17 @@
     "start": [
         {
             "command": "show",
-            "object": "kotaHappy"
+            "object": "kota",
+            "variant": "happy"
         },
         {
             "command": "say",
             "text": "My name is Kota"
+        },
+        {
+            "command": "show",
+            "object": "kota",
+            "variant": "tongue"
         },
         {
             "command": "say",
@@ -20,7 +26,11 @@
     "end": [
         {
             "command": "say",
-            "text": "Ending dialogue"
+            "text": "See you later"
+        },
+        {
+            "command": "hide",
+            "object": "kota"
         },
         {
             "command": "return"
