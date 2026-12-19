@@ -76,7 +76,7 @@ function loadDialogue() {
 
 function nextLine() {
     //Increase line by one
-    line++
+    lineID++
 
     loadCommand()
 
