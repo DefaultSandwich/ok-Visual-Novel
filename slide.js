@@ -18,7 +18,7 @@ async function fetchScript() {
 
         //await parseScript();
         script = scriptCache
-        await loadDialogue();
+        await loadCommand();
 
     } catch (error) {
         console.error(error.message);
