@@ -1,5 +1,5 @@
-{
-    "start": [
+[
+    {"start": [
         {
             "command": "show",
             "object": "kota",
@@ -19,11 +19,43 @@
             "text": "Nice to meet you"
         },
         {
+            "command": "say",
+            "text": "Would you like to meet X?"
+        },
+        {
+            "command": "menu",
+            "options": [
+                {
+                    "text": "yes",
+                    "commands": [
+                        {
+                            "command": "jump",
+                            "label": "meetX"
+                        }
+                    ]
+                },
+                {
+                    "text": "no",
+                    "commands": [{
+                            "command": "jump",
+                            "label": "end"
+                        }]
+                }
+            ]
+        },
+        {
             "command": "jump",
             "label": "end"
         }
-    ],
-    "end": [
+    ]},
+    {"meetX": [
+        {
+            "command": "show",
+            "object": "X",
+            "variant": ""
+        }
+    ]},
+    {"end": [
         {
             "command": "say",
             "text": "See you later"
@@ -35,5 +67,5 @@
         {
             "command": "return"
         }
-    ]
-}
+    ]}
+]
