@@ -1,6 +1,8 @@
 
 let scriptCache
-let lineID = 1
+let label = "start"
+let lineID = 0
+let script
 
 async function fetchScript() {
     //temporarily using scriptJson until parser is ready
@@ -15,6 +17,7 @@ async function fetchScript() {
         console.log(scriptCache);
 
         //await parseScript();
+        script = scriptCache
         await loadDialogue();
 
     } catch (error) {
@@ -22,66 +25,99 @@ async function fetchScript() {
     }
 }
 
-let script = []
-
-function parseScript() {
-//temporarily disabled for now, json file directly used in the meantime
-    script = scriptCache
-        .trim()
-        .split("\n")
-        .map(line => {
-            line = line.trim();
-
-            if (line.startsWith('"') && line.endsWith('"')) {
-                return {
-                    type: "say",
-                    content: line.slice(1, -1)
-                };
-            }
-
-            return
-            parseCommand(line);
 
 
+// function parseScript() {
+// //temporarily disabled for now, json file directly used in the meantime
+//     script = scriptCache
+//         .trim()
+//         .split("\n")
+//         .map(line => {
+//             line = line.trim();
 
-        });
-    console.log(script)
+//             if (line.startsWith('"') && line.endsWith('"')) {
+//                 return {
+//                     type: "say",
+//                     content: line.slice(1, -1)
+//                 };
+//             }
 
-
-}
-
-function parseCommand(line) {
-    let command = line
+//             return
+//             parseCommand(line);
 
 
 
-    return {
-        type: "command",
-        command: line[0],
-        content: line[1]
-    };
-}
+//         });
+//     console.log(script)
+
+
+// }
+
+// function parseCommand(line) {
+//     let command = line
+
+
+
+//     return {
+//         type: "command",
+//         command: line[0],
+//         content: line[1]
+//     };
+// }
 
 
 
 function loadDialogue() {
-    switch (script[lineID - 1].type) {
-        case "dialogue":
-            document.getElementById("dialogue").innerHTML = script[lineID - 1].content;
-
-        case "command":
-            runCommand((script[line - 1].content));
 
 
-    }
+    document.getElementById("dialogue").innerHTML = script[label][lineID]["text"];
 
 }
 
 function nextLine() {
     //Increase line by one
     line++
-    //update dialogue html
-    loadDialogue()
+
+    loadCommand()
+
+
+
+}
+
+function loadCommand(depth) {
+    //check excessive recursion
+    if(depth > 5){
+        console.warn("excessive recursion detected")
+        break
+    }
+
+    //switch based on command
+    switch (script[label][lineID]["command"]) {
+        case "say":
+            loadDialogue()
+            break
+            ;
+        case "show":
+            showObject()
+            break
+            ;
+        case "jump":
+
+            label = script[label][lineID]["label"]
+            lineID = 0
+            loadCommand(depth++)
+            break
+
+            ;
+        case "return":
+            document.location = "./index.html"
+            break
+            ;
+    }
+}
+
+function showObject(){
+    
 }
 
 
