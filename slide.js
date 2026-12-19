@@ -3,7 +3,8 @@ let scriptCache
 let lineID = 1
 
 async function fetchScript() {
-    const url = "./storyAssets/GameScript.md";
+    //temporarily using scriptJson until parser is ready
+    const url = "./storyAssets/scriptJSON";
     try {
         const response = await fetch(url);
         if (!response.ok) {
@@ -13,7 +14,7 @@ async function fetchScript() {
         scriptCache = await response.text();
         console.log(scriptCache);
 
-        await parseScript();
+        //await parseScript();
         await loadDialogue();
 
     } catch (error) {
@@ -24,7 +25,7 @@ async function fetchScript() {
 let script = []
 
 function parseScript() {
-
+//temporarily disabled for now, json file directly used in the meantime
     script = scriptCache
         .trim()
         .split("\n")
