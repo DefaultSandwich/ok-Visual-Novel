@@ -4,7 +4,7 @@ let lineID = 1
 
 async function fetchScript() {
     //temporarily using scriptJson until parser is ready
-    const url = "./storyAssets/scriptJSON";
+    const url = "./storyAssets/scriptJSON.json";
     try {
         const response = await fetch(url);
         if (!response.ok) {
