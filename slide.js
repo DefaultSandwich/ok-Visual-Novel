@@ -86,12 +86,12 @@ function nextLine() {
 
 function loadCommand(depth) {
     //check excessive recursion
-    if(depth > 5){
+    if (depth > 5) {
         console.warn("excessive recursion detected")
         return
     }
 
-    
+
 
     //switch based on command
     switch (script[label][lineID]["command"]) {
@@ -101,6 +101,10 @@ function loadCommand(depth) {
             ;
         case "show":
             showObject()
+            break
+            ;
+        case "hide":
+            hideObject()
             break
             ;
         case "jump":
@@ -118,8 +122,21 @@ function loadCommand(depth) {
     }
 }
 
-function showObject(){
+function showObject() {
+    document.getElementById(script[label][lineID]["object"]).hidden = false
 
+    let img = "./storyAssets/sprites/"
+    img += script[label][lineID]["object"]
+    img += " "
+    img += script[label][lineID]["variant"]
+    img += ".png"
+
+    document.getElementById(script[label][lineID]["object"]).src = img
+
+}
+
+function hideObject() {
+    document.getElementById(script[label][lineID]["object"]).hidden = true
 }
 
 
