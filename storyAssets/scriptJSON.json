@@ -1,13 +1,29 @@
-[
-    {"start":[
-        {"command":"show","object":"kotaHappy"},
-        {"command":"say","text":"My name is Kota"},
-        {"command":"say","text":"Nice to meet you"},
-        {"command":"jump","label":"end"}
-    ]}
-    ,
-    {"end":[
-        {"command":"say","text":"Ending dialogue"},
-        {"command":"return"}
-    ]}
-]
+{
+    "start": [
+        {
+            "command": "show",
+            "object": "kotaHappy"
+        },
+        {
+            "command": "say",
+            "text": "My name is Kota"
+        },
+        {
+            "command": "say",
+            "text": "Nice to meet you"
+        },
+        {
+            "command": "jump",
+            "label": "end"
+        }
+    ],
+    "end": [
+        {
+            "command": "say",
+            "text": "Ending dialogue"
+        },
+        {
+            "command": "return"
+        }
+    ]
+}
