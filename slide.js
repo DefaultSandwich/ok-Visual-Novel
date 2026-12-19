@@ -33,7 +33,7 @@ function parseScript() {
 
             if (line.startsWith('"') && line.endsWith('"')) {
                 return {
-                    type: "dialogue",
+                    type: "say",
                     content: line.slice(1, -1)
                 };
             }
