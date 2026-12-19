@@ -10,8 +10,8 @@ async function fetchScript() {
         if (!response.ok) {
             throw new Error(`Response status: ${response.status}`);
         }
-
-        scriptCache = await response.text();
+        // remember to switch back to .text()
+        scriptCache = await response.json();
         console.log(scriptCache);
 
         //await parseScript();
