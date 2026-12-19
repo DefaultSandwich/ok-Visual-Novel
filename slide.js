@@ -88,7 +88,7 @@ function loadCommand(depth) {
     //check excessive recursion
     if(depth > 5){
         console.warn("excessive recursion detected")
-        break
+        return
     }
 
     //switch based on command
@@ -117,7 +117,7 @@ function loadCommand(depth) {
 }
 
 function showObject(){
-    
+
 }
 
 
