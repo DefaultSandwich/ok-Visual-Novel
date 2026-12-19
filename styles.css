@@ -29,11 +29,18 @@ div.viewport {
 }
 
 div.ui {
+    /* important */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+
+    /* styles */
     font-family: "inter";
 }
 
-div.menu{
-    align-self: flex-end;
+div.menu {
+    align-self: center;
     display: flex;
     flex-direction: column;
     position: absolute;
@@ -43,7 +50,7 @@ div.menu{
     bottom: 5%;
 }
 
-div.option{
+div.option {
     width: 90%;
 }
 
