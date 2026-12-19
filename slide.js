@@ -70,7 +70,7 @@ async function fetchScript() {
 function loadDialogue() {
 
 
-    document.getElementById("dialogue").innerHTML = script[labelID][lineID]["text"];
+    document.getElementById("dialogue").innerHTML = script[label][lineID]["text"];
 
 }
 
@@ -91,11 +91,10 @@ function loadCommand(depth) {
         return
     }
 
-    //find labelID
-    labelID = script.indexOf(label)
+    
 
     //switch based on command
-    switch (script[labelID][lineID]["command"]) {
+    switch (script[label][lineID]["command"]) {
         case "say":
             loadDialogue()
             break
@@ -106,7 +105,7 @@ function loadCommand(depth) {
             ;
         case "jump":
 
-            label = script[labelID][lineID]["label"]
+            label = script[label][lineID]["label"]
             lineID = 0
             loadCommand(depth++)
             break
