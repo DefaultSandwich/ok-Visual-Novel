@@ -87,7 +87,7 @@ function nextLine() {
 
 function loadCommand(depth) {
 
-    let labelID = script.indexOf(label)
+    labelID = script.indexOf(label)
 
     //check excessive recursion
     if (depth > 5) {
