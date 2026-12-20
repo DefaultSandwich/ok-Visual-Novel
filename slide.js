@@ -168,7 +168,7 @@ function showMenu() {
         if (i - 1 < line["options"].length) {
             //show and label options
             document.getElementById(`option${i}`).hidden = false
-            document.getElementById(`option${i}`).innerHTML = line["options"][i]["label"]
+            document.getElementById(`option${i}`).innerHTML = line["options"][i]["text"]
 
         } else {
             //hide unneeded options
