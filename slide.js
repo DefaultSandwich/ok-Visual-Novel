@@ -158,6 +158,10 @@ function showMenu() {
     //unhide menu
     document.getElementById("menu").hidden = false
 
+    //disable next button
+    document.getElementById("next").disabled = true
+
+    //setup options
     for (let i = 1; i < 5; i++) {
         if (i - 1 < line["options"].length) {
             //show and label options
