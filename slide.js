@@ -86,8 +86,8 @@ function nextLine() {
 }
 
 function loadCommand(depth) {
+    let line = script[label][lineID]
 
-   
 
     //check excessive recursion
     if (depth > 5) {
@@ -98,10 +98,14 @@ function loadCommand(depth) {
 
 
     //switch based on command
-    switch (script[label][lineID]["command"]) {
+    switch (line["command"]) {
         case "say":
             loadDialogue()
             break
+            ;
+
+        case "menu":
+            showMenu();
             ;
         case "show":
             showObject()
@@ -119,7 +123,7 @@ function loadCommand(depth) {
             ;
         case "jump":
 
-            label = script[label][lineID]["label"]
+            label = line["label"]
             lineID = 0
             loadCommand(depth++)
             break
@@ -136,19 +140,41 @@ function showObject() {
     document.getElementById(script[label][lineID]["object"]).hidden = false
 
     let img = "./storyAssets/sprites/"
-    img += script[label][lineID]["object"]
+    img += line["object"]
     img += " "
-    img += script[label][lineID]["variant"]
+    img += line["variant"]
     img += ".png"
 
-    document.getElementById(script[label][lineID]["object"]).src = img
+    document.getElementById(line["object"]).src = img
 
 }
 
 function hideObject() {
-    document.getElementById(script[label][lineID]["object"]).hidden = true
+    document.getElementById(line["object"]).hidden = true
 }
 
+
+function showMenu() {
+    //unhide menu
+    document.getElementById("menu").hidden = false
+
+    for (let i = 1; i < 5; i++) {
+        if (i - 1 < line["options"].length) {
+            //show and label options
+            document.getElementById(`option${i}`).hidden = false
+            document.getElementById(`option${i}`).innerHTML = line["options"][i]["label"]
+
+        } else {
+            //hide unneeded options
+            document.getElementById(`option${i}`).hidden = true
+        }
+
+
+
+
+    }
+
+}
 
 
 let UIvisible = true
