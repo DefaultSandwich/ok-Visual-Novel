@@ -1,5 +1,5 @@
-[
-    {"start": [
+{
+    "start": [
         {
             "command": "show",
             "object": "kota",
@@ -36,10 +36,12 @@
                 },
                 {
                     "text": "no",
-                    "commands": [{
+                    "commands": [
+                        {
                             "command": "jump",
                             "label": "end"
-                        }]
+                        }
+                    ]
                 }
             ]
         },
@@ -47,15 +49,15 @@
             "command": "jump",
             "label": "end"
         }
-    ]},
-    {"meetX": [
+    ],
+    "meetX": [
         {
             "command": "show",
             "object": "X",
             "variant": ""
         }
-    ]},
-    {"end": [
+    ],
+    "end": [
         {
             "command": "say",
             "text": "See you later"
@@ -67,5 +69,5 @@
         {
             "command": "return"
         }
-    ]}
-]
+    ]
+}

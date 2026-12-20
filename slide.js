@@ -1,7 +1,7 @@
 
 let scriptCache
 let label = "start"
-let labelID = 0
+
 let lineID = 0
 let script
 
@@ -71,7 +71,7 @@ async function fetchScript() {
 function loadDialogue() {
 
 
-    document.getElementById("dialogue").innerHTML = script[labelID][lineID]["text"];
+    document.getElementById("dialogue").innerHTML = script[label][lineID]["text"];
 
 }
 
@@ -87,7 +87,7 @@ function nextLine() {
 
 function loadCommand(depth) {
 
-    labelID = script.indexOf(label)
+    label = script.indexOf(label)
 
     //check excessive recursion
     if (depth > 5) {
@@ -98,7 +98,7 @@ function loadCommand(depth) {
 
 
     //switch based on command
-    switch (script[labelID][lineID]["command"]) {
+    switch (script[label][lineID]["command"]) {
         case "say":
             loadDialogue()
             break
@@ -119,7 +119,7 @@ function loadCommand(depth) {
             ;
         case "jump":
 
-            label = script[labelID][lineID]["label"]
+            label = script[label][lineID]["label"]
             lineID = 0
             loadCommand(depth++)
             break
@@ -133,7 +133,7 @@ function loadCommand(depth) {
 }
 
 function showObject() {
-    document.getElementById(script[labelID][lineID]["object"]).hidden = false
+    document.getElementById(script[label][lineID]["object"]).hidden = false
 
     let img = "./storyAssets/sprites/"
     img += script[label][lineID]["object"]
@@ -141,12 +141,12 @@ function showObject() {
     img += script[label][lineID]["variant"]
     img += ".png"
 
-    document.getElementById(script[labelID][lineID]["object"]).src = img
+    document.getElementById(script[label][lineID]["object"]).src = img
 
 }
 
 function hideObject() {
-    document.getElementById(script[labelID][lineID]["object"]).hidden = true
+    document.getElementById(script[label][lineID]["object"]).hidden = true
 }
 
 
