@@ -165,10 +165,13 @@ function showMenu() {
 
     //setup options
     for (let i = 1; i < 5; i++) {
+        //note options are labeled option 1 to 4, but arrays start from 0
+
+
         if (i - 1 < line["options"].length) {
             //show and label options
             document.getElementById(`option${i}`).hidden = false
-            document.getElementById(`option${i}`).innerHTML = line["options"][i]["text"]
+            document.getElementById(`option${i}`).innerHTML = line["options"][i - 1]["text"]
 
         } else {
             //hide unneeded options
