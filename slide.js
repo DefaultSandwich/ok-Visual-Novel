@@ -87,6 +87,7 @@ function nextLine() {
 
 function loadCommand(depth) {
      line = script[label][lineID]
+     console.log(line)
 
 
     //check excessive recursion
@@ -180,6 +181,11 @@ function showMenu() {
     }
 
 }
+
+function chooseOption(option){
+
+}
+
 
 
 let UIvisible = true
