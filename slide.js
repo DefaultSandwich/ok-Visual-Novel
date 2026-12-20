@@ -1,7 +1,7 @@
 
 let scriptCache
 let label = "start"
-
+let line
 let lineID = 0
 let script
 
@@ -86,7 +86,7 @@ function nextLine() {
 }
 
 function loadCommand(depth) {
-    let line = script[label][lineID]
+     line = script[label][lineID]
 
 
     //check excessive recursion
