@@ -106,6 +106,7 @@ function loadCommand(depth) {
 
         case "menu":
             showMenu();
+            break
             ;
         case "show":
             showObject()
