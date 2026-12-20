@@ -186,7 +186,13 @@ function showMenu() {
 }
 
 function chooseOption(option){
-
+    // line["options"][option - 1]["commands"]
+    lineID++
+    loadCommand()
+    //hide menu
+    document.getElementById("menu").hidden = true
+    //undisable next button
+    document.getElementById("next").disabled = false
 }
 
 
