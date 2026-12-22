@@ -86,7 +86,7 @@ function nextLine() {
     if(lineID > script[label].length)
     {
         console.warn("lineID exceeds script length")
-        break
+        return
     }
     
     
