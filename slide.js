@@ -149,8 +149,8 @@ function loadCommand(depth) {
             withinMenu = false
             label = line["label"]
             console.log(label)
-            lineID = 0
-            loadCommand(depth + 1)
+            lineID = -1
+            nextLine()
             break
 
             ;
