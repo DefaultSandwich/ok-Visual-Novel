@@ -83,11 +83,7 @@ let optionID
 function nextLine() {
     //function called from game.html, button id = "next"
 
-    if(lineID > script[label].length)
-    {
-        console.warn("lineID exceeds script length")
-        return
-    }
+   
     
     
     //advances to the next line based on whether nested within menu or not
@@ -112,6 +108,12 @@ function loadCommand(depth) {
     console.log(depth)
     console.log(line)
 
+    //check if command exceeds limit
+     if(lineID > script[label].length)
+    {
+        console.warn("lineID exceeds script length")
+        return
+    }
 
     //check excessive recursion
     if (depth > 5) {
