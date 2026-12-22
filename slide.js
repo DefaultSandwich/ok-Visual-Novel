@@ -4,6 +4,7 @@ let label = "start"
 let line
 let lineID = 0
 let script
+let withinMenu = false
 
 async function fetchScript() {
     //temporarily using scriptJson until parser is ready
@@ -75,9 +76,24 @@ function loadDialogue() {
 
 }
 
+
+let nestedLineID
+let optionID
+
 function nextLine() {
-    //Increase line by one
-    lineID++
+    //function called from game.html, button id = "next"
+
+    
+    
+    //advances to the next line based on whether nested within menu or not
+    if (!withinMenu) {
+        lineID++
+        line = script[label][lineID]
+    } else{
+
+        nestedLineID++
+        line = script[label][lineID]["options"][optionID]["commands"][nestedLineID]
+    }
 
     loadCommand()
 
@@ -86,8 +102,8 @@ function nextLine() {
 }
 
 function loadCommand(depth) {
-     line = script[label][lineID]
-     console.log(line)
+
+    console.log(line)
 
 
     //check excessive recursion
@@ -106,6 +122,10 @@ function loadCommand(depth) {
             ;
 
         case "menu":
+            if(withinMenu){
+                console.warn("menu command may not be executed within a menu")
+            }
+
             showMenu();
             break
             ;
@@ -124,7 +144,7 @@ function loadCommand(depth) {
             break
             ;
         case "jump":
-
+            withinMenu = false
             label = line["label"]
             lineID = 0
             loadCommand(depth++)
@@ -185,13 +205,21 @@ function showMenu() {
 
 }
 
-function chooseOption(option){
+function chooseOption(option) {
+    //this function is called from the game.html file, directly from the buttons
+
+    //
+    optionID = option
+
     // line["options"][option - 1]["commands"]
-    lineID++
-    loadCommand()
+    withinMenu = true
+
+    //set to negative one as nextLine() increases it by one before moving on
+    nestedLineID = -1
+    nextLine()
     //hide menu
     document.getElementById("menu").hidden = true
-    //undisable next button
+    //un-disable next button
     document.getElementById("next").disabled = false
 }
 
