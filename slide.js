@@ -148,6 +148,7 @@ function loadCommand(depth) {
         case "jump":
             withinMenu = false
             label = line["label"]
+            console.log(label)
             lineID = 0
             loadCommand(depth + 1)
             break
