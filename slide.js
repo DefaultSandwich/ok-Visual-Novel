@@ -102,6 +102,8 @@ function nextLine() {
 }
 
 function loadCommand(depth) {
+    console.log(lineID)
+    console.log(nestedLineID)
     console.log(depth)
     console.log(line)
 
