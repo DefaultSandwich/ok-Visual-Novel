@@ -83,6 +83,11 @@ let optionID
 function nextLine() {
     //function called from game.html, button id = "next"
 
+    if(lineID > script[label.length])
+    {
+        console.warn("lineID exceeds script length")
+        break
+    }
     
     
     //advances to the next line based on whether nested within menu or not
