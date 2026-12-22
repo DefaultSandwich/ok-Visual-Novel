@@ -102,7 +102,7 @@ function nextLine() {
 }
 
 function loadCommand(depth) {
-
+    console.log(depth)
     console.log(line)
 
 
@@ -132,14 +132,14 @@ function loadCommand(depth) {
         case "show":
             showObject()
             lineID++
-            loadCommand(depth++)
+            loadCommand(depth + 1)
 
             break
             ;
         case "hide":
             hideObject()
             lineID++
-            loadCommand(depth++)
+            loadCommand(depth + 1)
 
             break
             ;
@@ -147,7 +147,7 @@ function loadCommand(depth) {
             withinMenu = false
             label = line["label"]
             lineID = 0
-            loadCommand(depth++)
+            loadCommand(depth + 1)
             break
 
             ;
