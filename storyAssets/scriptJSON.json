@@ -55,6 +55,14 @@
             "command": "show",
             "object": "X",
             "variant": ""
+        },
+        {
+            "command": "say",
+            "text": "See you later"
+        },
+        {
+            "command": "jump",
+            "label": "end"
         }
     ],
     "end": [
