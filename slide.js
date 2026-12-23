@@ -109,6 +109,12 @@ function loadCommand(depth) {
     console.log(depth)
     console.log(line)
 
+
+    if(line = undefined){
+        console.warn("line undefined")
+        return
+    }
+
     //check if command exceeds limit
      if(lineID > script[label].length)
     {
