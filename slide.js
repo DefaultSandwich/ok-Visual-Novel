@@ -194,6 +194,8 @@ function hideObject() {
 
 
 function showMenu() {
+    withinMenu = true
+    
     //unhide menu
     document.getElementById("menu").hidden = false
 
