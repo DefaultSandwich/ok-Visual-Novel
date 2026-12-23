@@ -121,6 +121,7 @@ function loadCommand(depth) {
         return
     }
 
+    //the depth check has been temporarily disabled!
     //check excessive recursion
     if (depth > 5) {
         console.warn("excessive recursion detected")
