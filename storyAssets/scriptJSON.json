@@ -61,12 +61,12 @@
         },
         {
             "command": "say",
-            "object": "Jin",
+            "name": "Jin",
             "text": "Hello im Jin"
         },
         {
             "command": "say",
-            "object": "Jin",
+            "name": "Jin",
             "text": "Are you in my class?"
         },
         {
