@@ -255,3 +255,12 @@ function toggleUI() {
 function runCommand(command) {
     console.log(command)
 }
+
+
+function showLog(){
+    document.getElementById("log").hidden = false
+}
+
+function hideLog(){
+    document.getElementById("log").hidden = true
+}
