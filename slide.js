@@ -84,14 +84,14 @@ let optionID
 function nextLine() {
     //function called from game.html, button id = "next"
     console.log("next line")
-   
-    
-    
+
+
+
     //advances to the next line based on whether nested within menu or not
     if (!withinMenu) {
         lineID++
         line = script[label][lineID]
-    } else{
+    } else {
 
         nestedLineID++
         line = script[label][lineID]["options"][optionID]["commands"][nestedLineID]
@@ -110,14 +110,13 @@ function loadCommand(depth) {
     console.log(line)
 
 
-    if(line == undefined){
+    if (line == undefined) {
         console.warn("line undefined")
         return
     }
 
     //check if command exceeds limit
-     if(lineID > script[label].length)
-    {
+    if (lineID > script[label].length) {
         console.warn("lineID exceeds script length")
         return
     }
@@ -138,7 +137,7 @@ function loadCommand(depth) {
             ;
 
         case "menu":
-            if(withinMenu){
+            if (withinMenu) {
                 console.warn("menu command may not be executed within a menu")
             }
 
@@ -160,7 +159,7 @@ function loadCommand(depth) {
             break
             ;
         case "jump":
-           withinMenu = false
+            withinMenu = false
             label = line["label"]
             console.log(label)
             lineID = -1
@@ -232,7 +231,7 @@ function chooseOption(option) {
 
     // line["options"][option - 1]["commands"]
     withinMenu = true
-    
+
     //hide menu
     document.getElementById("menu").hidden = true
     //un-disable next button

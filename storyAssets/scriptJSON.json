@@ -61,6 +61,10 @@
             "text": "Hello im X"
         },
         {
+            "command": "say",
+            "text": "Are you in my class?"
+        },
+        {
             "command": "jump",
             "label": "end"
         }
