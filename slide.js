@@ -20,7 +20,8 @@ async function fetchScript() {
 
         //await parseScript();
         script = scriptCache
-        await loadCommand();
+        lineID = -1
+        await nextLine();
 
     } catch (error) {
         console.error(error.message);
