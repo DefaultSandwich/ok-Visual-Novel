@@ -7,6 +7,7 @@
         },
         {
             "command": "say",
+            "object": "kota",
             "text": "My name is Kota"
         },
         {
@@ -16,10 +17,12 @@
         },
         {
             "command": "say",
+            "object": "kota",
             "text": "Nice to meet you"
         },
         {
             "command": "say",
+            "object": "kota",
             "text": "Would you like to meet X?"
         },
         {
@@ -58,10 +61,12 @@
         },
         {
             "command": "say",
+            "object": "kota",
             "text": "Hello im X"
         },
         {
             "command": "say",
+            "object": "x",
             "text": "Are you in my class?"
         },
         {
@@ -72,6 +77,7 @@
     "end": [
         {
             "command": "say",
+            "object": "kota",
             "text": "See you later"
         },
         {
