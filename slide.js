@@ -110,7 +110,7 @@ function loadCommand(depth) {
     console.log(line)
 
 
-    if(line = undefined){
+    if(line == undefined){
         console.warn("line undefined")
         return
     }
