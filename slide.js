@@ -160,7 +160,7 @@ function loadCommand(depth) {
             break
             ;
         case "jump":
-            withinMenu = false
+           
             label = line["label"]
             console.log(label)
             lineID = -1
@@ -229,7 +229,7 @@ function chooseOption(option) {
     optionID = option - 1
 
     // line["options"][option - 1]["commands"]
-    withinMenu = true
+    withinMenu = false
 
     //set to negative one as nextLine() increases it by one before moving on
     nestedLineID = -1
