@@ -58,7 +58,7 @@
         },
         {
             "command": "say",
-            "text": "See you later"
+            "text": "Hello im X"
         },
         {
             "command": "jump",
