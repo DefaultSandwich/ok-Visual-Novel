@@ -146,15 +146,13 @@ function loadCommand(depth) {
             ;
         case "show":
             showObject()
-            lineID++
-            loadCommand(depth + 1)
+            nextLine()
 
             break
             ;
         case "hide":
             hideObject()
-            lineID++
-            loadCommand(depth + 1)
+            nextLine()
 
             break
             ;
