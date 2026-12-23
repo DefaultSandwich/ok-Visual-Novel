@@ -7,7 +7,7 @@
         },
         {
             "command": "say",
-            "object": "kota",
+            "name": "Kota",
             "text": "My name is Kota"
         },
         {
@@ -17,13 +17,13 @@
         },
         {
             "command": "say",
-            "object": "kota",
+            "name": "Kota",
             "text": "Nice to meet you"
         },
         {
             "command": "say",
-            "object": "kota",
-            "text": "Would you like to meet X?"
+            "name": "Kota",
+            "text": "Would you like to meet Jin?"
         },
         {
             "command": "menu",
@@ -33,7 +33,7 @@
                     "commands": [
                         {
                             "command": "jump",
-                            "label": "meetX"
+                            "label": "meetJin"
                         }
                     ]
                 },
@@ -53,20 +53,20 @@
             "label": "end"
         }
     ],
-    "meetX": [
+    "meetJin": [
         {
             "command": "show",
-            "object": "x",
+            "object": "jin",
             "variant": "happy"
         },
         {
             "command": "say",
-            "object": "kota",
-            "text": "Hello im X"
+            "object": "Jin",
+            "text": "Hello im Jin"
         },
         {
             "command": "say",
-            "object": "x",
+            "object": "Jin",
             "text": "Are you in my class?"
         },
         {
@@ -77,7 +77,7 @@
     "end": [
         {
             "command": "say",
-            "object": "kota",
+            "name": "Kota",
             "text": "See you later"
         },
         {

@@ -72,7 +72,7 @@ async function fetchScript() {
 
 function loadDialogue() {
     //update name tag
-    document.getElementById("nameTag").innerHTML = line["object"];
+    document.getElementById("nameTag").innerHTML = line["name"];
     //update dialogue
     document.getElementById("dialogue").innerHTML = line["text"];
 
