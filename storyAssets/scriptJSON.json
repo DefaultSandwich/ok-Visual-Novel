@@ -53,8 +53,8 @@
     "meetX": [
         {
             "command": "show",
-            "object": "X",
-            "variant": ""
+            "object": "x",
+            "variant": "happy"
         },
         {
             "command": "say",
