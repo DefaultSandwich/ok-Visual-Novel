@@ -225,8 +225,8 @@ function showMenu() {
 function chooseOption(option) {
     //this function is called from the game.html file, directly from the buttons
 
-    //
-    optionID = option
+    //Option id should be 1 less than, since js starts from 0 not 1
+    optionID = option - 1
 
     // line["options"][option - 1]["commands"]
     withinMenu = true
