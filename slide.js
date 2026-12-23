@@ -232,14 +232,15 @@ function chooseOption(option) {
 
     // line["options"][option - 1]["commands"]
     withinMenu = true
-
-    //set to negative one as nextLine() increases it by one before moving on
-    nestedLineID = -1
-    nextLine()
+    
     //hide menu
     document.getElementById("menu").hidden = true
     //un-disable next button
     document.getElementById("next").disabled = false
+
+    //set to negative one as nextLine() increases it by one before moving on
+    nestedLineID = -1
+    nextLine()
 }
 
 
