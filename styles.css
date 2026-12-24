@@ -91,7 +91,8 @@ div.nameTag {
 
 }
 
-div[dialogue][log] {
+div.dialogue,
+div.log {
     background-color: white;
     outline-style: solid;
     outline-width: 0.1em;
