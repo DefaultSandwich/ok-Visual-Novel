@@ -98,11 +98,11 @@ div.log {
     outline-width: 0.1em;
     outline-color: black;
     border-radius: 1em;
+    box-sizing: border-box;
 }
 
 div.dialogue {
     align-self: baseline;
-    box-sizing: border-box;
     padding: 1em;
     width: 90vw;
     flex: 1;
@@ -111,6 +111,10 @@ div.dialogue {
 
 div.log {
     position: absolute;
+    width: 50%;
+    height: 100%;
+    padding: 5%;
+
 }
 
 button {
