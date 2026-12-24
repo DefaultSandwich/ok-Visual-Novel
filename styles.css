@@ -91,19 +91,25 @@ div.nameTag {
 
 }
 
-div.dialogue {
-    align-self: baseline;
+div[dialogue][log] {
     background-color: white;
     outline-style: solid;
     outline-width: 0.1em;
     outline-color: black;
     border-radius: 1em;
+}
 
+div.dialogue {
+    align-self: baseline;
     box-sizing: border-box;
     padding: 1em;
     width: 90vw;
     flex: 1;
 
+}
+
+div.log {
+    position: absolute;
 }
 
 button {
