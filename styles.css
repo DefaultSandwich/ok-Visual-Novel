@@ -100,6 +100,10 @@ div.log {
     border-radius: 1em;
     box-sizing: border-box;
 }
+div.logContent{
+    overflow-y: scroll;
+    height: 90%;
+}
 
 div.dialogue {
     align-self: baseline;
