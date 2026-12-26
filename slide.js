@@ -278,7 +278,7 @@ function updateBacklog() {
     backLog.push(line)
 
     //fetch logContent element
-    const logContent = document.getElementById("logContent").innerHTML
+    const logContent = document.getElementById("logContent")
 
     //create new line in logContent
     const newLine = document.createElement("div")
