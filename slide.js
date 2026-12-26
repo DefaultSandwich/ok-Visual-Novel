@@ -286,11 +286,11 @@ function updateBacklog() {
     //create NameTag
     const nameTag = document.createElement("div")
     nameTag.className = "smallNameTag"
-    nameTag.innerHTML = backLog[backLog.length]["name"]
+    nameTag.innerHTML = backLog[backLog.length - 1]["name"]
     //create text
     const textLine = document.createElement("div")
     textLine.className = "textLine"
-    textLine.innerHTML = backLog[backLog.length]["text"]
+    textLine.innerHTML = backLog[backLog.length - 1]["text"]
 
     newLine.append(nameTag)
     newLine.append(textLine)
