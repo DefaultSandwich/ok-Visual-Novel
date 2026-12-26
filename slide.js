@@ -5,6 +5,7 @@ let line
 let lineID = 0
 let script
 let withinMenu = false
+let backLog = []
 
 async function fetchScript() {
     //temporarily using scriptJson until parser is ready
@@ -75,6 +76,13 @@ function loadDialogue() {
     document.getElementById("nameTag").innerHTML = line["name"];
     //update dialogue
     document.getElementById("dialogue").innerHTML = line["text"];
+
+    //log in backlog
+    updateBacklog()
+
+
+
+
 
 }
 
@@ -257,10 +265,36 @@ function runCommand(command) {
 }
 
 
-function showLog(){
+function showLog() {
     document.getElementById("log").hidden = false
 }
 
-function hideLog(){
+function hideLog() {
     document.getElementById("log").hidden = true
+}
+
+function updateBacklog() {
+    //add line to backLog array
+    backLog.push(line)
+
+    //fetch logContent element
+    const logContent = document.getElementById("logContent").innerHTML
+
+    //create new line in logContent
+    const newLine = document.createElement("div")
+    newLine.className = "line"
+    //create NameTag
+    const nameTag = document.createElement("div")
+    nameTag.className = "smallNameTag"
+    nameTag.innerHTML = backLog[backLog.length]["name"]
+    //create text
+    const textLine = document.createElement("div")
+    textLine.className = "textLine"
+    textLine.innerHTML = backLog[backLog.length]["text"]
+
+    newLine.append(nameTag)
+    newLine.append(textLine)
+
+
+    logContent.append(newLine)
 }
