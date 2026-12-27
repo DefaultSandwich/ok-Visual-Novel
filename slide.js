@@ -288,7 +288,7 @@ function updateBacklog() {
     nameTag.className = "smallNameTag"
     
     let name = backLog[backLog.length - 1]["name"]
-    if( name != backLog[backLog.length - 2]["name"]){
+    if( name != backLog[backLog.length - 2]["name"] || backLog.length <= 1){
         nameTag.innerHTML = name
     }
     
