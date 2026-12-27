@@ -289,7 +289,7 @@ function updateBacklog() {
 
     let name = backLog[backLog.length - 1]["name"]
 
-    if (backLog.length > 1) {
+    if (backLog.length >= 1) {
         nameTag.innerHTML = name
         if (name == backLog[backLog.length - 2]["name"] ) {
             nameTag.innerHTML = ""
