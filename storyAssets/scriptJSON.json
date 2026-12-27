@@ -23,6 +23,11 @@
         {
             "command": "say",
             "name": "Kota",
+            "text": "Long page of yapping: yap yapya pya pyapya pyap yapyapyapyapyapyapyapya pyapyapyapyapyap yapyapyapy apyapyapy apyapyapyapyapy apyapyapyapyapyapyapyapyapyapyapya pyapyapyapyapyapyapyapy apyapyapyapyap"
+        },
+        {
+            "command": "say",
+            "name": "Kota",
             "text": "Would you like to meet Jin?"
         },
         {
@@ -63,6 +68,11 @@
             "command": "say",
             "name": "Jin",
             "text": "Hello im Jin"
+        },
+         {
+            "command": "say",
+            "name": "Jin",
+            "text": "Long page of yapping: yap yapya pya pyapya pyap yapyapyapyapyapyapyapya pyapyapyapyapyap yapyapyapy apyapyapy apyapyapyapyapy apyapyapyapyapyapyapyapyapyapyapya pyapyapyapyapyapyapyapy apyapyapyapyap"
         },
         {
             "command": "say",

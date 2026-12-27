@@ -103,7 +103,14 @@ div.log {
 div.logContent{
     overflow-y: scroll;
     height: 90%;
-  
+    margin-top:1em;
+
+   
+}
+div.line{
+    display:grid;
+    grid-template-columns: 5em auto;
+    
 }
 
 div.dialogue {
