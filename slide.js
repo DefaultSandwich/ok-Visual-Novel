@@ -291,7 +291,7 @@ function updateBacklog() {
 
     if (backLog.length > 1) {
         nameTag.innerHTML = name
-        if (name != backLog[backLog.length - 2]["name"] || ) {
+        if (name != backLog[backLog.length - 2]["name"] ) {
             nameTag.innerHTML = ""
         }
     }
