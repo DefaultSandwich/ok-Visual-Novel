@@ -102,8 +102,10 @@ div.log {
 }
 div.logContent{
     overflow-y: scroll;
+    overflow-wrap: anywhere;
     height: 90%;
     margin-top:1em;
+    
 
    
 }
